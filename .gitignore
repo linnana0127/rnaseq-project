@@ -1,0 +1,7 @@
+data/
+clean/
+qc/
+reference/
+bam/*.bam
+bam/*.sam
+bam/*.bai
